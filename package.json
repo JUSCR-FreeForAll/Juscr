@@ -1,0 +1,21 @@
+{
+  "name": "juscr-sovereign-integrated",
+  "version": "1.0.0",
+  "description": "Sovereign circuit with DKG, encrypted storage, vault policy, and Gmail auto-renew",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run tests/unit --coverage",
+    "test:unit": "vitest run tests/unit --coverage",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "bash scripts/ci-test.sh"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.2.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0",
+    "@vitest/coverage-v8": "^1.0.0",
+    "typescript": "^5.0.0"
+  }
+}
